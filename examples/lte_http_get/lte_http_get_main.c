@@ -45,6 +45,8 @@
 #include <errno.h>
 #include <sys/time.h>
 #include <stdlib.h>
+#include <unistd.h>
+#include <pthread.h>
 
 #include "lte/lte_api.h"
 #include "netutils/webclient.h"

@@ -47,6 +47,7 @@
 #include <poll.h>
 #include <arch/chip/gnss.h>
 #include <math.h>
+#include <unistd.h>
 
 #include "lwm2mclient.h"
 #include "liblwm2m.h"
