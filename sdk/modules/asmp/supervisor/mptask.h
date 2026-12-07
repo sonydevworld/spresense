@@ -108,7 +108,7 @@
 #endif
 
 #ifdef CONFIG_SMP
-#  define ACPU CONFIG_SMP_NCPUS
+#  define ACPU CONFIG_NCPUS
 #else
 #  define ACPU 1
 #endif
