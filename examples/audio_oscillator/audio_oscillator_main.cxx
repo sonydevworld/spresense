@@ -39,6 +39,7 @@
 
 #include <sdk/config.h>
 #include <stdio.h>
+#include <unistd.h>
 #include <arch/board/board.h>
 #include "oscillator.h"
 #include "audio/audio_synthesizer_api.h"
